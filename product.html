@@ -220,7 +220,7 @@ body {
           </button>
         </div>
         <div class="product-card jacket puma" data-price="2199">
-          <img src="./jacket.jpg" alt="Jacket">
+          <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTUpQYOIEzKe9u2Qu7jELwgrMR9UDax3qskmi5ObVaDH0Htjbz_oS2cnCgFRiCV0KrLcznmDRPq1vC4adoUDpy1JMyn4wv-4vvWPxkQ1NlnxHCOYlItEYgJ" alt="Jacket">
           <h5>Puma Winter Jacket</h5>
           <p>Jacket</p>
           <p>Brand: Puma</p>
@@ -234,7 +234,7 @@ body {
           </button>
         </div>
         <div class="product-card watch nike" data-price="2399">
-          <img src="./watch.jpg" alt="Watch">
+          <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRUapS8IeQ9C6otl4Q-OfLrtHuG1F-Tj0D040vZdkmH1lD6e5oUw6wZqrG5aLoe-D9D2HYeei-A_FPV2l_tMML2YYohUiHx_escVxfQe8PvbCrjKDpOrn8r7fQ" alt="Watch">
           <h5>Nike Smart Watch</h5>
           <p>Watch</p>
           <p>Brand: Nike</p>
@@ -248,7 +248,7 @@ body {
           </button>
         </div>
         <div class="product-card phone iphone" data-price="59999">
-          <img src="./iphone.png" alt="phone">
+          <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRs6MPpHNllloOo-l_q8wX4cOYWn5TXDJMNfj7SZ77hvLeNi_jzjdb96RWhPILZc5s77jtJxp3I2HGcT_cTfP2ZPBRQCRVt8IsqI7eMlILLFAbYwfbT8dOPWw" alt="phone">
           <h5>iPhone the Apple Product</h5>
           <p>iPhone</p>
           <p>Brand: Apple</p>
@@ -262,7 +262,7 @@ body {
           </button>
         </div>
         <div class="product-card teddy" data-price="2299">
-          <img src="./teddy1.png" alt="teddy">
+          <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQGfImr7DgrTojeVN23KrDlUxKhs2-5gybKfN16IPq0s1bMIxXPy4n_NTvhFTzbeoy_c14LlvhZ6Wi4r3nAu5KBIzJGL3MdupRCI3_adaR7ghpbwhZarT1Kig" alt="teddy">
           <h5>Beautyful Teddy</h5>
           <p>Teddy</p>
           <p>Brand: Nike</p>
@@ -276,7 +276,7 @@ body {
           </button>
         </div>
         <div class="product-card phones" data-price="13999">
-          <img src="phones.jpg" alt="phones">
+          <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQVvpFKsy5palnaTMYTYsx8lx8buIS0h0t4CzjVhHcl4_aUoJw0XlXGEM2JP1vmpT6pTeuq1QV7V-HrCc_3qA_YFw6RZ2llIzYaJ95YnHxXGO2rx34Pq0J0" alt="phones">
           <h5>Realme Smart Phones</h5>
           <p>Smart Phones</p>
           <p>Brand: realme</p>
@@ -290,7 +290,7 @@ body {
           </button>
         </div>
         <div class="product-card teddy" data-price="2,999">
-          <img src="./teddy2.png" alt="teddy">
+          <img src="https://m.media-amazon.com/images/I/711AGHSBagL._UY1100_.jpg" alt="teddy">
           <h5>Beautyful Teddy</h5>
           <p>Teddy</p>
           <p>Brand: Nike</p>
@@ -380,54 +380,5 @@ body {
   document.getElementById('filterForm').addEventListener('change', applyFilters);
   window.onload = applyFilters;
 </script>
-  <!-- <script src="js/cart.js"></script> -->
-  <!-- <script >
-   
-    
-    function searchProducts() {
-      const query = document.getElementById("searchInput").value.toLowerCase();
-      const cards = document.getElementsByClassName("product-card");
-      for (let card of cards) {
-        const name = card.querySelector("h5").textContent.toLowerCase();
-        if (name.includes(query)) {
-          card.style.display = "";
-        } else {
-          card.style.display = "none";
-        }
-      }
-    }
-
-    function applyFilters() {
-      const selectedCategories = Array.from(document.querySelectorAll('input[name="category"]:checked')).map(cb => cb.value);
-      const selectedBrands = Array.from(document.querySelectorAll('input[name="brand"]:checked')).map(cb => cb.value);
-      const selectedPrice = document.querySelector('input[name="price"]:checked').value;
-      
-      const cards = document.getElementsByClassName("product-card");
-      for (let card of cards) {
-        // Category filter
-        let categoryMatch = selectedCategories.length === 0 || selectedCategories.some(c => card.classList.contains(c));
-        // Brand filter
-        let brandMatch = selectedBrands.length === 0 || selectedBrands.some(b => card.classList.contains(b));
-       
-        let priceMatch = true;
-        const price = parseInt(card.getAttribute("data-price"));
-        if (selectedPrice === "0-999") priceMatch = price <= 999;
-        else if (selectedPrice === "1000-1999") priceMatch = price >=1000 && price <=1999;
-        else if (selectedPrice === "2000") priceMatch = price >= 2000;
-
-        
-        if (categoryMatch && brandMatch && priceMatch) {
-          card.style.display = "";
-        } else {
-          card.style.display = "none";
-        }
-      }
-    }
-
-   
-    document.getElementById('filterForm').addEventListener('change', applyFilters);
-   
-    window.onload = applyFilters;
-  </script> -->
-</body>
+ </body>
 </html>
